@@ -1,0 +1,40 @@
+# Required sections
+#
+name: "Fiiix it"
+author: "YCF_xfg"
+author_link: "https://github.com/youcefimohamed"
+
+category: Cryptography
+
+difficulty: easy
+
+description: |
+  > Our secret agent tried to smuggle a message hidden in Base64... but something went wrong during transmission , can you help me fix it?
+  > Here it is: ```V4dXN7ZzAwZF9Kb0JfWTB1X2g0VjNfNzBfdU5kM3I1dDRuRF9IMHdfQjQ1MzY0X3cwUms1fQ```
+  > flag format: ```nexus{...}```
+  **Author** : YCF_xfg
+flags:
+
+
+  - nexus{g00d_JoB_Y0u_h4V3_70_uNd3r5t4nD_H0w_B45364_w0Rk5}
+
+
+topics:
+
+
+tags:
+
+  
+
+files:
+
+
+
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 15
+    minimum: 50
+state: visible
+version: "0.1"

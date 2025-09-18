@@ -1,0 +1,43 @@
+
+name: "crypto Pirate 1"
+author: "YCF_xfg"
+author_link: "https://github.com/youcefimohamed"
+
+category: crypto
+
+difficulty: medium
+
+description: 
+    Inside a dark maze, strange messages are tangled with the XOR Enigma.  
+    You must learn how the XOR operation works to make sense of these messages.  
+    Will you solve the puzzle and find out what they say?  
+
+      **Author:**  YCF_xfg
+flags:
+
+  - nexus{C0ngr4t4ltI0ns_n0w_U_truly_und3rst4nd_1t!!}
+
+
+
+connection_info: nc nex-trace.nexus-security-club.com 3005
+
+
+topics:
+  - XOR
+
+
+tags:
+  - cryptography
+  - XOR
+  - learn
+  
+
+
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 15
+    minimum: 50
+state: visible
+version: "0.1"

@@ -1,0 +1,31 @@
+name: "Root Back"
+
+
+category: crypto
+
+difficulty: easy-med
+description: |
+  >  Let's see if you can decrypt this 
+  **Author**: YCF_xfg
+flags:
+  - nexus{ID000000R_GOESSS_BBRRRR}
+topics:
+  - crypto
+  
+tags:
+  - warmup
+
+
+#connection_info: http://nex-trace.nexus-security-club.com:2004
+
+files:
+  - ./challenge/thifina_alphabet.jpg  
+  - ./challenge/challenge.txt
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 10
+    minimum: 50
+state: visible
+version: "0.1"

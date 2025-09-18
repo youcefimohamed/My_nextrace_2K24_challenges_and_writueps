@@ -1,0 +1,44 @@
+# Required sections
+#
+name: "XOR cake"
+author: "YCF_xfg"
+author_link: "https://github.com/youcefimohamed"
+
+category: crypto
+
+difficulty: hard
+
+description: |
+  > I encrypted a message using a XOR algorithm I found online.  
+  After two months, I tried to decrypt the message to read it, but I found out that the algorithm had created a file containing multiple lines of encryption.  
+  I dont understand what happened. Can you help me decrypt this message? It is very important!  
+
+  **Author** : YCF_xfg
+flags:
+
+  - nexus{w3Lc0m3_t0_CrYpT0_h3LL!!!}
+
+
+topics:
+  - XOR
+  - modular arithmetic
+
+
+tags:
+  - cryptography
+  - XOR
+
+
+files:
+  - challenge/challenge.py
+  - challenge/encrypted_flags.txt
+
+
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 15
+    minimum: 50
+state: visible
+version: "0.1"

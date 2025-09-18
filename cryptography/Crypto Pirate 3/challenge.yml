@@ -1,0 +1,41 @@
+
+name: "crypto Pirate 2"
+author: "YCF_xfg"
+author_link: "https://github.com/youcefimohamed"
+
+category: crypto
+
+difficulty: medium
+
+description: |
+  >   The tall walls of the RSA Fortress are guarded by secrets of prime numbers.  
+  >   To enter, you must follow the RSA steps to create strong keys.  
+  >   Can you unlock the fortress and discover its hidden treasures?  
+
+  **Author** : YCF_xfg
+flags:
+
+  - nexus{Br4v0!_n0w_Y0u_Kn0w_h0w_RSA_w0rks}
+
+
+connection_info: nc nex-trace.nexus-security-club.com 3006
+
+topics:
+  - RSA 
+
+
+
+tags:
+  - cryptography
+  - RSA
+  - learn
+
+
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 15
+    minimum: 50
+state: visible
+version: "0.1"
